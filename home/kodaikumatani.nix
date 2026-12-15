@@ -1,19 +1,17 @@
 { config, pkgs, dotfiles, ... }:
 
 {
+  imports = [ ./common.nix ];
+
   home.username = "kodaikumatani";
   home.homeDirectory = "/home/kodaikumatani";
   home.stateVersion = "25.11";
 
+  # 共通パッケージは common.nix。ここは NixOS 固有のもの。
   home.packages = with pkgs; [
-    neovim
-    gh
-    ghq
-    fzf
+    mise
     tmux
     ghostty
-    starship
-    mise
     lsof
     kubectl
     cursor-cli

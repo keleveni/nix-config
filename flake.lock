@@ -3,15 +3,15 @@
     "dotfiles": {
       "flake": false,
       "locked": {
-        "lastModified": 1778942870,
-        "narHash": "sha256-xQlpK7xmYAqnRtXB4SnVetZBsHXKhDZA+j4z0AYVVBc=",
-        "owner": "kodaikumatani",
+        "lastModified": 1793720444,
+        "narHash": "sha256-X8kXnY8HlTHh5Vb/7yUZ+AsMESVFyL2qps5i8j++4xc=",
+        "owner": "keleveni",
         "repo": "dotfiles",
-        "rev": "a14503a3c7c504dd23dfe31a160d1884652a1908",
+        "rev": "a4e323aa23e994656dff7ae081e8b1af366ae883",
         "type": "github"
       },
       "original": {
-        "owner": "kodaikumatani",
+        "owner": "keleveni",
         "repo": "dotfiles",
         "type": "github"
       }

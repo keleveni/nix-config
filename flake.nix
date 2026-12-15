@@ -19,6 +19,15 @@
   };
 
   outputs = { self, nixpkgs, home-manager, dotfiles, plasma-manager }: {
+    # macOS（Apple Silicon）: home-manager 単体。パッケージのみ管理する
+    homeConfigurations."kodai_kumatani_yume" = home-manager.lib.homeManagerConfiguration {
+      pkgs = nixpkgs.legacyPackages.aarch64-darwin;
+      modules = [
+        ./home/common.nix
+        ./home/darwin.nix
+      ];
+    };
+
     nixosConfigurations.nixos = nixpkgs.lib.nixosSystem {
       system = "x86_64-linux";
       modules = [
